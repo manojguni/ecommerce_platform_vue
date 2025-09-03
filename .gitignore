@@ -1,0 +1,32 @@
+# General
+.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+*.log
+
+# Ruby / Rails
+.bundle/
+log/
+tmp/
+vendor/bundle/
+.byebug_history
+storage/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.pid
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+
+# Stripe
+stripe.log
